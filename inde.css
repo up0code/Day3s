@@ -1,0 +1,120 @@
+.container{
+    position: absolute;
+    width: 700px;
+    background: hwb(0 95% 4%);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 50%;
+    left: 50%;
+     transform: translate(-50%, -50%);
+    /* gap: 10px; */
+    /* display: flex;
+    justify-content: center;
+    align-items: baseline; */
+
+}
+.rect1{
+    width: 200px;
+    height: 300px;
+    padding-right: 10px;
+    right: 30px;
+    background-color: hsl(31, 77%, 52%);
+
+    /* border: 2px solid black; */
+    /* background-color: gold 500: hsl(31, 77, 52); */
+/* background-color: Gold; */
+/* display: flex;
+flex-direction: column-reverse;
+justify-content: center; */
+}
+p{
+    color:  hsla(0, 0%, 100%, 0.75);
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.rect2{
+     width: 200px;
+    height: 300px;
+    padding-right: 10px;
+    right: 30px;
+    /* border: 2px solid black; */
+    background-color: hsl(184, 100%, 22%)
+    
+    /* display: flex; */
+/* flex-direction: column-reverse;
+justify-content: center; */
+}
+.rect3{
+     width: 200px;
+    height: 300px;
+    padding-right: 10px;
+    right: 3px;
+    /* border: 2px solid black; */
+    background-color: hsl(179, 100%, 13%)
+    /* display: flex;
+flex-direction: column-reverse;
+justify-content: center; */
+}
+#sedan{
+    position: relative;
+    border-radius: 10px;
+    margin: 20px;
+    background-color:  hsla(0, 0%, 100%, 0.75);
+    border: 2px solid white;
+    color: gold;
+    padding-right: 10px;
+    right: 30px;
+}
+
+#suv{
+    position: relative;
+    border-radius: 10px;
+    margin: 20px;
+    background-color:  hsla(0, 0%, 100%, 0.75);
+    border: 2px solid white;
+    color:  hsl(184, 100%, 22%);
+    padding-right: 10px;
+    right: 30px;
+}
+    
+
+#lu{
+    position: relative;
+    border-radius: 10px;
+    margin: 20px;
+    background-color:  hsla(0, 0%, 100%, 0.75);
+    border: 2px solid white;
+    color:  hsl(31, 77%, 52%);
+    padding-right: 10px;
+    right: 30px;
+}
+#box{
+    position: relative;
+    top: 5%;
+    
+    margin: 10px;
+    /* padding-right: 50px; */
+    padding-right: 10px;
+    right: 30px;
+}
+#text{
+    margin: auto;
+    /* padding-right: 20px;
+    padding: 20px; */
+    padding-right: 10px;
+    right: 30px;
+
+}
+#head{
+    color: white;
+    font-size: 15px;
+    margin: 20px;
+    /* padding-right: 50px;
+    left: 70px; */
+    padding-right: 10px;
+    right: 30px;}
+
